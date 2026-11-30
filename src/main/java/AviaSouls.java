@@ -36,20 +36,20 @@ public class AviaSouls {
         return result;
     }
 
-public Ticket[] searchAndSortBy(
-        String from,
-        String to,
-        Comparator<Ticket> comparator
-) {
-    Ticket[] result = new Ticket[0];
+    public Ticket[] searchAndSortBy(
+            String from,
+            String to,
+            Comparator<Ticket> comparator
+    ) {
+        Ticket[] result = new Ticket[0];
 
-    for (Ticket ticket : tickets) {
-        if (ticket.getFrom().equals(from) && ticket.getTo().equals(to)) {
-            result = addToArray(result, ticket);
+        for (Ticket ticket : tickets) {
+            if (ticket.getFrom().equals(from) && ticket.getTo().equals(to)) {
+                result = addToArray(result, ticket);
+            }
         }
-    }
 
-    Arrays.sort(result, comparator);
-    return result;
-}
+        Arrays.sort(result, comparator);
+        return result;
+    }
 }
